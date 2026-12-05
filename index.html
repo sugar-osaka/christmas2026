@@ -158,7 +158,7 @@
         <a href="#schedule" class="nav-link" style="text-decoration: none">Schedule</a>
         <a href="#notes" class="nav-link" style="text-decoration: none">Notes</a>
         <a href="#visit" class="nav-link" style="text-decoration: none">Visit</a>
-        <a href="#reserve" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #143319; color: #F3EEE6; text-decoration: none; font-family: 'Zen Kaku Gothic New', sans-serif; font-size: 13px; letter-spacing: 0.1em">予約する</a>
+        <a href="#reserve" class="js-head-reserve" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #143319; color: #F3EEE6; text-decoration: none; font-family: 'Zen Kaku Gothic New', sans-serif; font-size: 13px; letter-spacing: 0.1em">予約する</a>
       </nav>
     </div>
   </header>
@@ -192,7 +192,7 @@
       <div style="flex: 1.4 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
         <p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-bottom: 10px; border-bottom: 1px solid #CFC3B3"><span style="font-family: 'Shippori Mincho', serif; font-weight: 500; font-size: 17px; letter-spacing: 0.08em">お受け取り時間</span><span style="font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 16px; color: #6B5E52">Pick-up time</span></p>
         <p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(23px, 2.9vw, 40px); line-height: 1.15; white-space: nowrap">12:00 / 13:30 / 15:00 / 16:30</p>
-        <p style="margin: 0; font-size: 13px; color: #8A3A30"><span style="display: inline-block">※ 12/25(金) 16:30 の枠は、</span><span style="display: inline-block">ご予約数が上限に達したため</span><span style="display: inline-block">受付を終了しました。</span></p>
+        <p class="js-hide-closed" style="margin: 0; font-size: 13px; color: #8A3A30"><span style="display: inline-block">※ 12/25(金) 16:30 の枠は、</span><span style="display: inline-block">ご予約数が上限に達したため</span><span style="display: inline-block">受付を終了しました。</span></p>
       </div>
       <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
         <p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-bottom: 10px; border-bottom: 1px solid #CFC3B3"><span style="font-family: 'Shippori Mincho', serif; font-weight: 500; font-size: 17px; letter-spacing: 0.08em">ご予約期間</span><span style="font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 16px; color: #6B5E52">Reservation</span></p>
@@ -414,8 +414,8 @@
         <h3 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 500; font-size: 20px; letter-spacing: 0.06em">お受け取りできる日</h3>
         <p style="margin: 0; font-size: 14px; color: #4F443A">ケーキの種類とサイズによって、お受け取りできる日が異なります。12/19-22は一部のケーキのみ、12/23-25は全てのケーキをご予約いただけます。</p>
         <p style="margin: 0; font-size: 13px; color: #4F443A">お受け取り時間はどの日も 12:00 / 13:30 / 15:00 / 16:30 からお選びいただけます。</p>
-        <p style="margin: 0; padding: 12px 16px; border: 1px solid #8A3A30; font-size: 13px; line-height: 1.8; color: #8A3A30">店頭でのご予約受付は終了しました。<br>現在は<a href="#reserve" style="color: #8A3A30">オンライン</a>のみご予約を承っております。</p>
-        <p style="margin: 0; padding: 12px 16px; border: 1px solid #8A3A30; font-size: 13px; line-height: 1.8; color: #8A3A30"><span class="ib">12/25(金) 16:30 のお受け取り枠は、</span><span class="ib">ご予約数が上限に達したため</span><span class="ib">受付を終了しました。</span><br><span class="ib">12/25は 12:00 / 13:30 / 15:00 から</span><span class="ib">お選びください。</span></p>
+        <p data-closed="今年のクリスマスケーキのご予約受付は終了しました。<br>たくさんのご予約、ありがとうございました。" style="margin: 0; padding: 12px 16px; border: 1px solid #8A3A30; font-size: 13px; line-height: 1.8; color: #8A3A30">店頭でのご予約受付は終了しました。<br>現在は<a href="#reserve" style="color: #8A3A30">オンライン</a>のみご予約を承っております。</p>
+        <p class="js-hide-closed" style="margin: 0; padding: 12px 16px; border: 1px solid #8A3A30; font-size: 13px; line-height: 1.8; color: #8A3A30"><span class="ib">12/25(金) 16:30 のお受け取り枠は、</span><span class="ib">ご予約数が上限に達したため</span><span class="ib">受付を終了しました。</span><br><span class="ib">12/25は 12:00 / 13:30 / 15:00 から</span><span class="ib">お選びください。</span></p>
       </div>
       <div style="flex: 1.6 1 480px; min-width: 0; overflow-x: auto">
         <table style="width: 100%; border-collapse: collapse; font-size: 14px">
@@ -452,7 +452,7 @@
       <div style="max-width: 640px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
         <h2 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 500; font-size: clamp(19px, 2vw, 22px); letter-spacing: 0.06em"><span class="ib">12/23〜25は、</span><span class="ib">当日販売限定のケーキも。</span></h2>
         <p style="margin: 0; font-size: 14px; color: #4F443A"><span class="ib">この3日間は、</span><span class="ib">ブッシュドノエルの形をした</span><span class="ib">当日販売限定のホールケーキや、</span><span class="ib">クリスマス仕様の</span><span class="ib">カットケーキも店頭に並びます。</span><br class="sp-br"><span class="ib">ご予約なしでお買い求めいただけます。</span></p>
-        <p class="dayof-note" style="margin: 4px 0 0; padding: 12px 20px; border: 1px solid #8A3A30; font-size: 14px; color: #8A3A30"><span class="ib">数に限りがあり、</span><span class="ib">売り切れ次第</span><span class="ib">販売終了となります。</span><br><span class="ib">確実にお求めになりたい方は、</span><span class="ib">ご予約ケーキを</span><span class="ib">ご利用ください。</span><br><span class="ib">当日販売限定のケーキの</span><span class="ib">お取り置きはできません。</span></p>
+        <p class="dayof-note" style="margin: 4px 0 0; padding: 12px 20px; border: 1px solid #8A3A30; font-size: 14px; color: #8A3A30"><span class="ib">数に限りがあり、</span><span class="ib">売り切れ次第</span><span class="ib">販売終了となります。</span><br><span class="js-hide-closed"><span class="ib">確実にお求めになりたい方は、</span><span class="ib">ご予約ケーキを</span><span class="ib">ご利用ください。</span><br></span><span class="ib">当日販売限定のケーキの</span><span class="ib">お取り置きはできません。</span></p>
       </div>
     </div>
   </section>
@@ -463,7 +463,7 @@
       <h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(40px, 5vw, 64px); line-height: 1"><span style="font-style: italic">How to</span> Reserve</h2>
       <p style="margin: 0; font-size: 13px; color: #6B5E52; letter-spacing: 0.1em">ご予約方法</p>
     </div>
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: -16px 0 48px">
+    <div class="js-hide-closed" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: -16px 0 48px">
       <button type="button" class="js-avail-open" style="display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 28px; border: 1px solid #143319; background: transparent; color: #143319; font-family: inherit; font-size: 14px; letter-spacing: 0.12em; cursor: pointer">時間帯ごとの受付状況を見る<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1.5" y="2.5" width="13" height="11"/><path d="M1.5 6h13M6 6v7.5M10 6v7.5"/></svg></button>
       <span style="font-size: 13px; color: #6B5E52">ケーキ・お受け取り時間ごとの受付状況を確認できます。</span>
     </div>
@@ -471,15 +471,15 @@
       <div style="display: flex; flex-direction: column; gap: 12px">
         <p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 26px; color: #8A3A30">Online</p>
         <h3 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 500; font-size: 20px">オンラインでご予約</h3>
-        <p class="js-after-open" hidden style="margin: 0; font-size: 14px; color: #4F443A">ケーキ・お受け取り日・時間を選んでお申し込みください。お受け取りの際に、ご予約確定メールに記載の「ご予約番号（ご予約ID）」を確認いたします。メールは必ず保管してください。</p>
+        <p class="js-after-open" hidden data-closed="ご予約受付は終了しました。お受け取りの際に、ご予約確定メールに記載の「ご予約番号（ご予約ID）」を確認いたします。メールは必ず保管してください。" style="margin: 0; font-size: 14px; color: #4F443A">ケーキ・お受け取り日・時間を選んでお申し込みください。お受け取りの際に、ご予約確定メールに記載の「ご予約番号（ご予約ID）」を確認いたします。メールは必ず保管してください。</p>
         <a class="js-reserve" href="#reserve" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 36px; margin-top: 8px; background: #143319; color: #F3EEE6; text-decoration: none; font-size: 14px; letter-spacing: 0.12em"><span class="js-reserve-label">オンライン予約ページへ</span><svg class="js-reserve-arrow" aria-hidden="true" width="22" height="10" viewBox="0 0 22 10" fill="none" stroke="#F3EEE6" stroke-width="1.2"><path d="M0 5h21M17 1l4 4-4 4"/></svg></a>
       </div>
       <div style="display: flex; flex-direction: column; gap: 12px">
         <p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 26px; color: #8A3A30">In store</p>
         <h3 style="margin: 0; font-family: 'Shippori Mincho', serif; font-weight: 500; font-size: 20px">ご来店でのご予約</h3>
         <p class="js-before-open" hidden style="align-self: flex-start; margin: 0; padding: 0 0 4px; border-bottom: 1px solid #8A3A30; color: #8A3A30; font-size: 15px; font-weight: 500; letter-spacing: 0.04em">ご予約開始 11/1(日) 12:00〜</p>
-        <p style="align-self: flex-start; margin: 0; padding: 0 0 4px; border-bottom: 1px solid #8A3A30; color: #8A3A30; font-size: 15px; font-weight: 500; letter-spacing: 0.04em">店頭でのご予約受付は終了しました</p>
-        <p style="margin: 0; font-size: 14px; color: #4F443A">現在はオンラインのみご予約を承っております。「オンライン予約ページへ」からお申し込みください。お電話でのご予約は承っておりません。</p>
+        <p style="align-self: flex-start; margin: 0; padding: 0 0 4px; border-bottom: 1px solid #8A3A30; color: #8A3A30; font-size: 15px; font-weight: 500; letter-spacing: 0.04em" data-closed="ご予約受付は終了しました">店頭でのご予約受付は終了しました</p>
+        <p data-closed="店頭・オンラインともに、今年のクリスマスケーキのご予約受付は終了しました。たくさんのご予約、ありがとうございました。" style="margin: 0; font-size: 14px; color: #4F443A">現在はオンラインのみご予約を承っております。「オンライン予約ページへ」からお申し込みください。お電話でのご予約は承っておりません。</p>
         <a href="https://sugar-osaka.github.io/sugar/ebie/" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 56px; padding: 0 36px; margin-top: 8px; border: 1px solid #143319; color: #143319; text-decoration: none; font-size: 14px; letter-spacing: 0.12em">店舗情報を見る</a>
       </div>
     </div>
@@ -579,14 +579,17 @@
     setTimeout(function () { render(); setInterval(render, 60 * 1000); }, nextMidnight - now + 500);
   })();
   const RESERVE_OPEN_AT = Date.parse("2026-11-01T12:00:00+09:00");
+  const RESERVE_CLOSE_AT = Date.parse("2026-12-06T00:00:00+09:00");   // ★ご予約受付の終了（この時刻から予約ボタンを止め、全てのケーキを受付終了の表示に）
   (function () {
     const btns = document.querySelectorAll(".js-reserve");
     const isOpen = function () { return Date.now() >= RESERVE_OPEN_AT; };
+    const isClosed = function () { return Date.now() >= RESERVE_CLOSE_AT; };
     const apply = function () {
       const open = isOpen();
       document.querySelectorAll(".js-after-open").forEach(function (el) { el.hidden = !open; });  // 受付開始後だけ表示する文章
       document.querySelectorAll(".js-before-open").forEach(function (el) { el.hidden = open; });  // 受付開始前だけ表示する案内
       btns.forEach(function (a) {
+        if (isClosed()) return;   // 受付終了後は closeAll の表示のまま
         const label = a.querySelector(".js-reserve-label");
         const arrow = a.querySelector(".js-reserve-arrow");
         if (open) {
@@ -605,9 +608,50 @@
     };
     btns.forEach(function (a) {
       a.addEventListener("click", function (e) {
-        if (!isOpen()) { e.preventDefault(); e.stopImmediatePropagation(); }
+        if (!isOpen() || isClosed()) { e.preventDefault(); e.stopImmediatePropagation(); }
       });
     });
+    /* ご予約受付終了：予約ボタンを止め、案内文と全てのケーキの表示を「受付終了」に切り替える（注意事項はそのまま） */
+    let closedDone = false;
+    const closeAll = function () {
+      if (closedDone) return; closedDone = true;
+      btns.forEach(function (a) {
+        a.removeAttribute("href"); a.removeAttribute("target");
+        a.setAttribute("aria-disabled", "true"); a.classList.add("is-before-open");
+        const label = a.querySelector(".js-reserve-label"), arrow = a.querySelector(".js-reserve-arrow");
+        if (label) label.textContent = "ご予約受付は終了しました";
+        if (arrow) arrow.style.display = "none";
+      });
+      document.querySelectorAll(".js-head-reserve").forEach(function (a) {   // ヘッダーの「予約する」→ 赤字の「受付終了」（押せない）
+        a.removeAttribute("href"); a.setAttribute("aria-disabled", "true"); a.textContent = "受付終了";
+        a.style.background = "transparent"; a.style.color = "#8A3A30"; a.style.border = "1px solid #8A3A30"; a.style.cursor = "default"; a.style.pointerEvents = "none";
+      });
+      document.querySelectorAll(".js-hide-closed").forEach(function (el) { el.hidden = true; el.style.display = "none"; });
+      document.querySelectorAll("[data-closed]").forEach(function (el) { el.innerHTML = el.dataset.closed; });
+      document.querySelectorAll("#collection article").forEach(function (art) {
+        const photo = art.firstElementChild;
+        if (!photo.classList.contains("sold")) {
+          photo.classList.add("sold");
+          photo.querySelectorAll(".photo-few, .photo-sold, .photo-tags").forEach(function (el) { el.remove(); });
+          const lab = document.createElement("p");
+          lab.className = "sold-label"; lab.setAttribute("aria-hidden", "true");
+          lab.innerHTML = '<span class="en">Sold out</span><span class="ja">ご予約受付終了</span>';
+          photo.appendChild(lab);
+          photo.querySelectorAll("img").forEach(function (img) { img.alt = img.alt.replace(/）$/, "・ご予約受付終了）"); });
+        }
+        const pick = photo.nextElementSibling;
+        if (pick && pick.tagName === "P") { pick.textContent = "ご予約受付は終了しました"; pick.style.color = "#8A3A30"; }
+      });
+      document.querySelectorAll("#schedule td").forEach(function (td) {
+        if (td.textContent.trim() === "予約可") { td.textContent = "受付終了"; td.style.cssText = "text-align: center; color: #8C7F72; font-size: 12px; white-space: nowrap"; }
+      });
+    };
+    if (isClosed()) closeAll();
+    else {
+      const left = RESERVE_CLOSE_AT - Date.now();
+      if (left < 2147483647) setTimeout(closeAll, left + 500);   // ページを開いたまま0時を迎えたら自動で切り替え
+      document.addEventListener("visibilitychange", function () { if (!document.hidden && isClosed()) closeAll(); });
+    }
     if (!apply()) {
       const wait = RESERVE_OPEN_AT - Date.now();
       if (wait < 2147483647) setTimeout(apply, wait + 500);       // ページを開いたまま12時を迎えたら自動で切り替え
